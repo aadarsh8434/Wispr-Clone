@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "wispr-clone",
+  "version": "0.1.0",
+  "identifier": "com.tauri.wispr",
+
+  "build": {
+    "frontendDist": "."
+  },
+
+  "app": {
+    "windows": [
+      {
+        "title": "Wispr Clone",
+        "width": 800,
+        "height": 600,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  }
+}
